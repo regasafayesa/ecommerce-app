@@ -1,0 +1,19 @@
+===========================================
+QUICK FIX: Wrong Directory
+===========================================
+
+You're in: C:\Users\regas\backend
+Should be: C:\Users\regas\Saved Games\backend
+
+SOLUTION:
+---------
+
+Run this command in PowerShell:
+
+cd "C:\Users\regas\Saved Games\backend"
+npm run dev
+
+OR use the batch script:
+Double-click: start-backend.bat
+
+===========================================
